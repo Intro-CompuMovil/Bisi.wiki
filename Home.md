@@ -57,3 +57,4 @@ Ajustes
 Perfil
 
 ![WhatsApp Image 2023-08-19 at 5 37 01 PM](https://github.com/Intro-CompuMovil/Bisi/assets/83511886/ab443aa1-c24f-4a76-bdc1-ee382cff7ba5)
+.
