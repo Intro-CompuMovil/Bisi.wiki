@@ -8,7 +8,9 @@ Bisi
 
 # **Integrantes**
 * Sergio Parra
-![]("C:\Users\vianr\Downloads\WhatsApp Image 2023-08-31 at 2.50.55 AM.jpeg")
+
+![WhatsApp Image 2023-08-31 at 2 50 55 AM](https://github.com/Intro-CompuMovil/Bisi/assets/83511886/707e4c69-18fd-4f79-abc8-bd9399d63487)
+
 Estudiante de sexto semestre de ingeniería de sistemas, tengo 19 años, hago parte del equipo de MovilMinds como desarrollador de Bisi
 
 * Juan Esteban Villamil 
