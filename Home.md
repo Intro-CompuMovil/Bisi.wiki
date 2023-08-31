@@ -9,7 +9,7 @@ Bisi
 # **Integrantes**
 * Sergio Parra
 
-![WhatsApp Image 2023-08-31 at 2 50 55 AM](https://github.com/Intro-CompuMovil/Bisi/assets/83511886/707e4c69-18fd-4f79-abc8-bd9399d63487)
+![WhatsApp Image 2023-08-31 at 2 53 22 AM](https://github.com/Intro-CompuMovil/Bisi/assets/83511886/35e3691a-3d18-4201-b6e6-42d85453be4d)
 
 Estudiante de sexto semestre de ingeniería de sistemas, tengo 19 años, hago parte del equipo de MovilMinds como desarrollador de Bisi
 
