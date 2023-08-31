@@ -8,14 +8,14 @@ Bisi
 
 # **Integrantes**
 * Sergio Parra
-
-Estudiante de sexto semestre de ingeniería de sistemas, tengo 21 años, hago parte del equipo de MovilMinds como desarrollador de Bisi
+![]("C:\Users\vianr\Downloads\WhatsApp Image 2023-08-31 at 2.50.55 AM.jpeg")
+Estudiante de sexto semestre de ingeniería de sistemas, tengo 19 años, hago parte del equipo de MovilMinds como desarrollador de Bisi
 
 * Juan Esteban Villamil 
 
 ![WhatsApp Image 2023-08-23 at 9 58 16 PM](https://github.com/Intro-CompuMovil/Bisi/assets/83511886/e8aeb97e-944e-4cff-adc3-5980b1827974)
 
-Estudiante de sexto semestre de ingeniería de sistemas, tengo 19 años, hago parte del equipo de MovilMinds como desarrollador de Bisi
+Estudiante de sexto semestre de ingeniería de sistemas, tengo 20 años, hago parte del equipo de MovilMinds como desarrollador de Bisi
 
 * Maria Fernanda Cercado
 
